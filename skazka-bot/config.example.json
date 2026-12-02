@@ -1,0 +1,15 @@
+{
+  "token": "",
+  "bot_name": "Сказочник",
+  "proxy": "https://tg-proxy.sanchellico.workers.dev/bot",
+  "reveal_delay_sec": 600,
+  "discussion_group_id": null,
+  "llm": {
+    "enabled": true,
+    "base_url": "https://openrouter.ai/api/v1",
+    "api_key": "",
+    "model": "openai/gpt-4o-mini",
+    "use_vision": true,
+    "timeout": 90
+  }
+}

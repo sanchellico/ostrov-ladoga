@@ -1,0 +1,15 @@
+[Unit]
+Description=Training hub — menu of skill bots
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/root/hub-bot
+ExecStart=/usr/bin/python3 /root/hub-bot/bot.py
+Restart=always
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

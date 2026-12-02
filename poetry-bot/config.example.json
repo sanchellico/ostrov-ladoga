@@ -1,0 +1,9 @@
+{
+  "token": "",
+  "bot_name": "Поэзия",
+  "bot_username": "Poetry_skill_bot",
+  "proxy": "https://tg-proxy.sanchellico.workers.dev/bot",
+  "min_words": 30,
+  "session_sec": 1800,
+  "discussion_group_id": -1004382586912
+}

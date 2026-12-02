@@ -1,0 +1,16 @@
+{
+  "token": "",
+  "bot_name": "Тренировки",
+  "bot_username": "Training_skill_bot",
+  "proxy": "https://tg-proxy.sanchellico.workers.dev/bot",
+  "discussion_group_id": -1004382586912,
+  "games": [
+    {"id": "art", "title": "🖼 Картина", "blurb": "опиши картину", "username": "Imagine_find_bot"},
+    {"id": "skazka", "title": "📖 Сказочник", "blurb": "назови персонажа сказки", "username": "SkazochnikGuess_bot"},
+    {"id": "goroskop", "title": "🔮 Гороскоп", "blurb": "назови знак зодиака", "username": "Goroskop_try_bot"},
+    {"id": "one2one", "title": "👤 Портрет", "blurb": "напиши характеристику", "username": "One2one_true_bot"},
+    {"id": "poetry", "title": "✍️ Поэзия", "blurb": "продолжи стих", "username": "Poetry_skill_bot"},
+    {"id": "wish", "title": "🎁 Пожелание", "blurb": "напиши пожелание", "username": "wishes_best_bot"},
+    {"id": "vinyl", "title": "🎵 Какая пластинка?", "blurb": "шуточный бот", "username": "vynil_daddy_bot"}
+  ]
+}

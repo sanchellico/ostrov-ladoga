@@ -1,0 +1,26 @@
+{
+  "token": "",
+  "proxy": "https://tg-proxy.sanchellico.workers.dev/bot",
+  "reveal_delay_sec": 600,
+  "met_department_id": null,
+  "met_search_q": "painting",
+  "discussion_group_id": -1004382586912,
+  "llm": {
+    "enabled": true,
+    "base_url": "https://openrouter.ai/api/v1",
+    "api_key": "",
+    "model": "openai/gpt-4o-mini",
+    "use_vision": true,
+    "timeout": 90
+  },
+  "sources": {
+    "met": {
+      "enabled": true,
+      "weight": 1
+    },
+    "russian": {
+      "enabled": true,
+      "weight": 1
+    }
+  }
+}
